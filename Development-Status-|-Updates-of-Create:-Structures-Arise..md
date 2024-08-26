@@ -5,7 +5,7 @@
 
 
 ***
->#  Create structures arise: 134.7.5 | In Progress ( 1.20.1 forge )
+>#  Create structures arise: 134.7.5 | Available   1.20.1 forge.
 >#  Create structures arise: 133.6.4 | Available - 1.20.1 forge.
 >#  Create structures arise: 132.5.3 | Available - 1.20.1 forge.
 >#  Create structures arise: 132.4.2 | Available - 1.20.1 forge.
