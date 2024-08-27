@@ -8,7 +8,7 @@
 
 ***
 >#  Create structures arise: 135.8.6 | In development ( Forge 1.20.1 & 1.19.2 )
->#  Create structures arise: 134.7.5 | Available   1.19.2 forge. NEW!
+>#  Create structures arise: 134.7.5 | Available   1.19.2 forge.
 >#  Create structures arise: 134.7.5 | Available   1.20.1 forge.
 >#  Create structures arise: 133.6.4 | Available - 1.20.1 forge.
 >#  Create structures arise: 132.5.3 | Available - 1.20.1 forge.
