@@ -7,7 +7,7 @@
 ***
 
 ***
->#  Create structures arise: 139.12.11 | In Dev - 1.19.2 & 1.20.1 forge. Bug fixes, ( 2 ) new structures, biome support for our mod.
+>#  Create structures arise: 139.12.11 | In Dev - 1.19.2 & 1.20.1 forge. Bug fixes, ( 2 ) new structures, Lootr mod support. biome support for our mod.
 >#  Create structures arise: 138.11.10 | Available - 1.19.2 & 1.20.1 forge.
 >#  Create structures arise: 137.10.9 | Available - 1.19.2 forge.
 >#  Create structures arise: 137.10.9 | Available - 1.20.1 forge.
